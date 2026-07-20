@@ -1,16 +1,44 @@
-# 👋 Hi, I'm Sana Azhar!
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:1e3c72,50:2563eb,100:38bdf8&text=Sana%20Azhar&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Frontend%20Developer%20%7C%20Aspiring%20Full%20Stack%20Developer&descAlignY=58&descSize=20" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sana-azhar-117sa017/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanaazhar117@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
+<h1 align="center"> Hey, I'm Sana Azhar!</h1>
+
+<h3 align="center">
+Frontend Developer | Aspiring Full Stack Developer | JavaScript Enthusiast
+</h3>
+
+<p align="center">
+Passionate about building responsive, user-friendly websites and continuously improving my web development skills.
+</p>
+
+<p align="center">
+  <a href="https://github.com/SanaAzhar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sana-azhar-117sa017">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:sanaazhar117@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+
+---
+
+<!-- Typing SVG Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=4169E1&center=true&vCenter=true&width=800&height=65&lines=Building+Responsive+Web+Experiences;+Passionate+Full+Stack+Developer;JavaScript+Enthusiast;Solving+Problems+with+Code;Always+Learning+%26+Growing;Creating+Responsive+Web+Apps" alt="Typing SVG" />
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **BS Software Engineering graduate** from Virtual University of Pakistan with an unshakable passion for **web development** and **software engineering**. My journey began with a fascination for creating functional, user-friendly applications, and today I'm driven to master the **MERN Stack** and build solutions that truly make a difference.
+I'm a **BS Software Engineering graduate** from Virtual University of Pakistan with an unshakable passion for **web development** and **software engineering**. My journey began with a fascination for creating functional, user-friendly applications, and today I'm driven to master the **Full Stack** and build solutions that truly make a difference.
 
-🎯 **Mission**: To become a skilled **MERN Stack Developer** and **Freelancer**, delivering high-quality web solutions for real-world problems. I believe in continuous learning, hands-on practice, and contributing meaningfully to every project I undertake.
+🎯 **Mission**: To become a skilled **Full Stack Developer** and **Freelancer**, delivering high-quality web solutions for real-world problems. I believe in continuous learning, hands-on practice, and contributing meaningfully to every project I undertake.
 
 > *"Code is not just about logic; it's about solving problems and creating experiences."*
 
@@ -23,39 +51,69 @@ I'm a **BS Software Engineering graduate** from Virtual University of Pakistan w
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### **Backend Technologies**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### **Databases**
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### **Tools & Platforms**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 
 ---
 
 ## 📚 What I'm Currently Learning
 
-- **MERN Stack Development** - Building full-stack JavaScript applications
 - **Advanced JavaScript** - ES6+, async/await, and modern frameworks
 - **RESTful APIs** - Designing and consuming APIs
-- **Full Stack Web Development** - From MN Tech Academy
+- **Full Stack Web Development** - From **MN Tech Academy**
+- **MERN Stack Development** - Building full-stack JavaScript application
 - **Real-World Project Development** - Professional-grade applications
 
 ---
 
-## 🏆 Key Projects
+## 🏆 Featured Projects
 
-### 🎓 **SkillHub - Online Platform for Self-Paced Short Courses**
+### 🎯 **Quiz Application**
+Interactive quiz application with score calculation, grading system, and responsive UI.
+- **Tech Stack**: HTML5, CSS3, JavaScript
+- **Features**: Score tracking, grade calculation, responsive design
+
+---
+
+### ✅ **Username Validation System**
+JavaScript-based username validation with dynamic real-time feedback.
+- **Tech Stack**: JavaScript, HTML5, CSS3
+- **Features**: Real-time validation, dynamic feedback, user-friendly interface
+
+---
+
+### 👨‍💼 **Employee Attendance Manager**
+A simple employee attendance management system that records attendance and generates a complete attendance report.
+- **Tech Stack**: HTML5, CSS3, JavaScript
+- **Features**: Add employees, mark attendance (Present/Absent), attendance report, total present & absent count
+
+ --- 
+
+### 🛒 **Shopping Cart**
+Frontend shopping cart interface focusing on DOM manipulation.
+- **Tech Stack**: JavaScript, HTML5, CSS3
+- **Features**: Interactive cart, DOM manipulation, responsive design
+
+---
+
+### 👨‍🏫 **Instructor Portfolio Website**
+Modern responsive portfolio website built with HTML and CSS.
+- **Tech Stack**: HTML5, CSS3
+- **Features**: Responsive design, clean layout, professional portfolio
+
+---
+
+### 🎓 **Skill Hub - Online Platform for Self-Paced Short Courses**
 **Duration**: October 2023 - July 2024
 
 A comprehensive web-based learning platform developed as part of my academic project under the guidance of university instructors.
@@ -70,7 +128,7 @@ A comprehensive web-based learning platform developed as part of my academic pro
 **Technologies Used:**
 - Frontend: HTML5, CSS3, Bootstrap
 - Backend: PHP
-- Database: MySQL (SQL)
+- Database: MySQL
 
 **Achievements:**
 - Successfully applied theoretical concepts to practical implementation
@@ -93,6 +151,17 @@ A comprehensive web-based learning platform developed as part of my academic pro
 - Created secure user authentication system
 - Practiced version control and collaborative development
 
+### **MN Tech Academy**
+**Role**: Full Stack Development Student
+
+**Duration**: April 2026 - Present
+
+**Key Focus Areas:**
+- Full Stack Web Development
+- Modern JavaScript frameworks
+- Building real-world applications
+- Industry best practices
+
 ---
 
 ## 🎓 Education
@@ -100,29 +169,29 @@ A comprehensive web-based learning platform developed as part of my academic pro
 | **Institution** | **Program** | **Duration** |
 |----------------|-------------|--------------|
 | Virtual University of Pakistan | BS Software Engineering | Oct 2022 - Sept 2025 |
+| MN Tech Academy | Full Stack Web Development | April 2026 - Present |
 | Quid-e-Azam University | BSc Computer Science | July 2018 - March 2021 |
 | KRL | Intermediate (ICS) | April 2016 - March 2018 |
-| MN Tech Academy | Full Stack Web Development | April 2026 |
 
 ---
 
-## 💡 Why I Chose the MERN Stack
+## 💡 Why I Chose Full Stack Development
 
-The **MERN Stack** represents the future of web development - it's modern, efficient, and allows for building end-to-end JavaScript applications. As a developer who enjoys both design and logic, MERN offers the perfect balance:
+Full Stack Development represents the complete picture of web development - from creating beautiful user interfaces to building robust server-side applications. As a developer who enjoys both design and logic, Full Stack offers the perfect balance:
 
-- **MongoDB**: Flexible, document-based database for modern applications
-- **Express.js**: Lightweight and fast backend framework
-- **React**: Powerful, component-based UI library
-- **Node.js**: JavaScript runtime for scalable server-side applications
+**Frontend**: Crafting intuitive, responsive, and engaging user interfaces
+**Backend**: Building scalable, secure, and efficient server-side logic
+**Database**: Managing and optimizing data storage and retrieval
+**Integration**: Seamlessly connecting all layers for optimal performance
 
-The ability to use **JavaScript across the entire stack** makes development faster and more cohesive. Plus, the strong community support and abundance of resources make it an ideal choice for both learning and professional development.
+The ability to **work across the entire stack** makes development more comprehensive and efficient. Plus, the strong community support and abundance of resources make it an ideal choice for both learning and professional development.
 
 ---
 
 ## 🎯 Goals & Aspirations
 
 ### **Short-Term Goals (2026-2027)**
-- [ ] Master the full **MERN Stack** ecosystem
+- [ ] Master **Full Stack Development** ecosystem
 - [ ] Build and deploy **5+ real-world applications**
 - [ ] Start freelancing and collaborate with **global clients**
 - [ ] Contribute to **open-source projects**
@@ -140,16 +209,16 @@ The ability to use **JavaScript across the entire stack** makes development fast
 ## 🌟 Skills & Competencies
 
 ### **Technical Skills**
-- **Frontend**: HTML5, CSS3, JavaScript, Bootstrap, React
+- **Frontend**: HTML5, CSS3, JavaScript, Bootstrap
 - **Backend**: PHP, Node.js, Express.js
 - **Databases**: MySQL, MongoDB
-- **Other**: Git, GitHub, Postman, XAMPP
+- **Other**: Git, GitHub, VS Code, XAMPP
 
 ### **Soft Skills**
-- 📝 **Decision-Making** - Analytical and solution-oriented approach
+- 📝 **Problem-Solving** - Analytical and solution-oriented approach
 - 🗣️ **Communication** - Clear and effective in English
 - 🤝 **Team Collaboration** - Great team player with leadership qualities
-- 🎯 **Problem-Solving** - Systematic approach to challenges
+- 🎯 **Decision-Making** - Systematic and strategic thinking
 - ⏰ **Time Management** - Efficient and deadline-driven
 
 ---
@@ -157,10 +226,10 @@ The ability to use **JavaScript across the entire stack** makes development fast
 ## 💻 What I'm Working On
 
 I'm currently expanding my skills in:
-- Building RESTful APIs with Node.js and Express
-- Creating dynamic UIs with React
-- Integrating MongoDB for data persistence
-- Deploying full-stack applications
+- Building web applications using Full Stack development
+- Creating responsive and user-friendly interfaces
+- Managing databases and server-side operations
+- Implementing modern JavaScript features
 - Freelance web development projects
 
 ---
@@ -174,21 +243,22 @@ I'm excited about:
 - **Networking** - Connecting with fellow developers and industry professionals
 
 ### 📬 Reach Out!
-- **Email**: [sanaazhar117@gmail.com](mailto:sanaazhar117@gmail.com)
-- **LinkedIn**: [Sana Azhar](https://www.linkedin.com/in/sana-azhar-117sa017/)
-- **GitHub**: [Your GitHub Handle]
+<p align="center">
+  <a href="https://github.com/SanaAzhar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sana-azhar-117sa017">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:sanaazhar117@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 <div align="center">
 
-### 📊 GitHub Stats
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical)
-
----
 
 ### 💬 Let's Build Something Amazing Together!
 
